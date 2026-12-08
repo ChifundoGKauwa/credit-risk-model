@@ -25,7 +25,7 @@ The dataset contains **32,581+ borrower records** with demographic, loan, and cr
 | `cb_person_default_on_file` | Historical default flag (`Y` / `N`) |
 | `cb_person_cred_hist_length` | Length of borrower's credit history (in years) |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Data Manipulation & EDA:** `pandas`, `numpy`, `matplotlib`, `seaborn`
 * **Machine Learning & Deep Learning:** `scikit-learn`, `xgboost`, `torch` (PyTorch with CUDA GPU support)
